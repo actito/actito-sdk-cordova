@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## Upcoming release
+
+- Fix installation due to the missing `Package.swift`
+
+#### Breaking changes
+
+- Remove CocoaPods support. The native iOS libraries are now only available through Swift Package Manager
+- Require cordova-ios 8.0.1 or above
+
 ## 5.3.0
 
 - Bump minimum deployment target to iOS 15 for XCode 27 compatibility
