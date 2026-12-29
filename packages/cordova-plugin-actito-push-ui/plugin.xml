@@ -6,6 +6,10 @@
 
     <name>Actito Push UI</name>
 
+    <engines>
+        <engine name="cordova-ios" version=">=8.0.1" />
+    </engines>
+
     <js-module name="ActitoPushUI" src="build/actito-push-ui.bundle.js">
         <clobbers target="ActitoPushUI" />
         <merges target="cordova.plugins.ActitoPushUI" />
@@ -62,14 +66,5 @@
         <source-file src="src/ios/ActitoPushUIPlugin.swift" />
         <source-file src="src/ios/ActitoPushUIPluginEventBroker.swift" />
         <source-file src="src/ios/ActitoPushUILogger.swift" />
-
-        <podspec>
-            <config>
-                <source url="https://github.com/CocoaPods/Specs.git" />
-            </config>
-            <pods use-frameworks="true">
-                <pod name="Actito/ActitoPushUIKit" spec="5.3.0" nospm="true" />
-            </pods>
-        </podspec>
     </platform>
 </plugin>
