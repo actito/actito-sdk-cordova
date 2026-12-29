@@ -6,6 +6,10 @@
 
     <name>Actito User Inbox</name>
 
+    <engines>
+        <engine name="cordova-ios" version=">=8.0.1" />
+    </engines>
+
     <js-module name="ActitoUserInbox" src="build/actito-user-inbox.bundle.js">
         <clobbers target="ActitoUserInbox" />
         <merges target="cordova.plugins.ActitoUserInbox" />
@@ -49,14 +53,5 @@
         </config-file>
 
         <source-file src="src/ios/ActitoUserInboxPlugin.swift" />
-
-        <podspec>
-            <config>
-                <source url="https://github.com/CocoaPods/Specs.git" />
-            </config>
-            <pods use-frameworks="true">
-                <pod name="Actito/ActitoUserInboxKit" spec="5.3.0" nospm="true" />
-            </pods>
-        </podspec>
     </platform>
 </plugin>

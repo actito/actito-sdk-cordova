@@ -6,6 +6,10 @@
 
     <name>Actito Assets</name>
 
+    <engines>
+        <engine name="cordova-ios" version=">=8.0.1" />
+    </engines>
+
     <js-module name="ActitoAssets" src="build/actito-assets.bundle.js">
         <clobbers target="ActitoAssets" />
         <merges target="cordova.plugins.ActitoAssets" />
@@ -49,14 +53,5 @@
         </config-file>
 
         <source-file src="src/ios/ActitoAssetsPlugin.swift" />
-
-        <podspec>
-            <config>
-                <source url="https://github.com/CocoaPods/Specs.git" />
-            </config>
-            <pods use-frameworks="true">
-                <pod name="Actito/ActitoAssetsKit" spec="5.3.0" nospm="true" />
-            </pods>
-        </podspec>
     </platform>
 </plugin>

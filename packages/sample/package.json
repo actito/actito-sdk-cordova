@@ -11,7 +11,7 @@
     "cordova:refresh-plugins": "yarn cordova:remove-platforms && yarn cordova:add-android && yarn cordova:add-ios",
     "cordova:remove-platforms": "rm -rf platforms plugins",
     "cordova:add-android": "cordova platform add android",
-    "cordova:add-ios": "cordova platform add ios; cd platforms/ios; pod install"
+    "cordova:add-ios": "cordova platform add ios"
   },
   "keywords": [
     "ecosystem:cordova"
@@ -29,8 +29,7 @@
     "cordova-plugin-actito-loyalty": "5.3.0",
     "cordova-plugin-actito-push": "5.3.0",
     "cordova-plugin-actito-push-ui": "5.3.0",
-    "cordova-plugin-dialogs": "^2.0.2",
-    "ios-deploy": "^1.12.2"
+    "cordova-plugin-dialogs": "^2.0.2"
   },
   "cordova": {
     "plugins": {

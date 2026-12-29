@@ -76,7 +76,7 @@ bundle exec fastlane bump version:3.4.0
 [bundle exec] fastlane update_sample
 ```
 
-Updates the lockfile of each package and sample app pods.
+Updates the lockfile of each package and recreates the sample app platforms.
 
 #### Examples
 ```sh

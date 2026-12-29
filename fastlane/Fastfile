@@ -103,13 +103,13 @@ lane :bump do |options|
 
   # Plugin
   files = Dir['../packages/cordova-plugin-actito*/plugin.xml']
-  regex = /(?<!xml )version=".*"/
-  replacement = "version=\"#{version}\""
+  regex = /(<plugin\s[^>]*?\sversion=")[^"]*"/
+  replacement = "\\1#{version}\""
   files.each { |file| update_file(file, regex, replacement) }
 end
 
 desc <<-DESC
-Updates the lockfile of each package and sample app pods.
+Updates the lockfile of each package and recreates the sample app platforms.
 
 #### Examples
 ```sh
@@ -180,27 +180,8 @@ def update_native_android_libraries(version)
 end
 
 def update_native_ios_libraries(version)
-  UI.message('Updating Cordova iOS pod dependencies.')
-  update_cordova_ios_pod_dependencies(version)
-
   UI.message('Updating Cordova iOS SPM files.')
   update_cordova_ios_spm_files(version)
-end
-
-def update_cordova_ios_pod_dependencies(version)
-  files = Dir['../packages/cordova-plugin-actito*/plugin.xml']
-
-  regex = /
-    <pod
-    \s+name="Actito\/(Actito.*Kit)"
-    \s+spec="[^"]*"
-    (\s+nospm="true")?
-    \s*\/>
-  /x
-
-  replacement = '<pod name="Actito/\1" spec="' + version + '"\2 />'
-
-  files.each { |file| update_file(file, regex, replacement) }
 end
 
 def update_cordova_ios_spm_files(version)

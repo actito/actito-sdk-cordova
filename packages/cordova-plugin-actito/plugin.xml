@@ -6,6 +6,10 @@
 
     <name>Actito</name>
 
+    <engines>
+        <engine name="cordova-ios" version=">=8.0.1" />
+    </engines>
+
     <js-module name="Actito" src="build/actito.bundle.js">
         <clobbers target="Actito" />
         <merges target="cordova.plugins.Actito" />
@@ -59,15 +63,5 @@
         <source-file src="src/ios/ActitoPlugin.swift" />
         <source-file src="src/ios/ActitoPluginEventBroker.swift" />
         <source-file src="src/ios/ActitoLogger.swift" />
-
-        <podspec>
-            <config>
-                <source url="https://github.com/CocoaPods/Specs.git" />
-            </config>
-            <pods use-frameworks="true">
-                <pod name="Actito/ActitoKit" spec="5.3.0" nospm="true" />
-                <pod name="Actito/ActitoUtilitiesKit" spec="5.3.0" nospm="true" />
-            </pods>
-        </podspec>
     </platform>
 </plugin>
