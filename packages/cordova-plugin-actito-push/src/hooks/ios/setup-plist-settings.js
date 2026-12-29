@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-require-imports */
 
 const cordovaIos = require('cordova-ios');
-const fs = require('fs-extra');
+const fs = require('fs');
 const path = require('path');
 const plist = require('plist');
 
