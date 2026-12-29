@@ -23,6 +23,7 @@
     "src",
     "build",
     "plugin.xml",
+    "Package.swift",
     "CHANGELOG.md",
     "MIGRATION.md"
   ],
